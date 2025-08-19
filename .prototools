@@ -1,0 +1,6 @@
+moon = "latest"
+uv = "0.7.9"
+python = "3.11"
+
+[settings]
+auto-install = true

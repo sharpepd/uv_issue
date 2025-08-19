@@ -1,0 +1,10 @@
+# https://moonrepo.dev/docs/config/workspace
+$schema: "https://moonrepo.dev/schemas/workspace.json"
+# extends: 'https://artifactory.cloud.zf-world.com/artifactory/azp-037_generic_dev_local/public/dpe/moon/workspace-base-v0.yml'
+
+
+projects:
+  - "moon.yml"
+
+vcs:
+  defaultBranch: main

@@ -1,0 +1,11 @@
+# This defines the python dependencies for the whole project.
+
+[project]
+name = "test"
+version = "0.0.0"
+description = "dpe-do! Productivity Action framework."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "xonsh==0.19.3",
+]

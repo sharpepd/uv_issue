@@ -1,0 +1,8 @@
+tasks:
+  test:
+    script: |
+      print ("Here!")
+    options:
+      windowsShell: xonsh
+      unixShell: xonsh
+    toolchain: python
